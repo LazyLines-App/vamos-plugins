@@ -7,7 +7,7 @@ connector call and its result are saved.
 
   list   show the Vamos tool calls in a transcript, with size, time and what each was asked
   use    copy a spare answer from mock-library/ into one case's own mocks/
-  write  write one call's real result as plugins/vamos/evals/mocks/vamos/<tool>.md (or into a case)
+  write  write one call's real result as evals/cases/vamos/mocks/vamos/<tool>.md (or into a case)
 
 A transcript is a path to a .jsonl file, a session id (its main transcript and its subagents'), or a
 project folder. Session ids are looked up under ~/.claude/projects/*/.
@@ -42,7 +42,7 @@ import uuid
 from pathlib import Path
 
 PROJECTS = Path(os.environ.get("CLAUDE_PROJECTS_DIR", "~/.claude/projects")).expanduser()
-DEFAULT_MOCKS = Path(__file__).resolve().parent.parent / "plugins" / "vamos" / "evals"
+DEFAULT_MOCKS = Path(__file__).resolve().parent.parent / "evals" / "cases" / "vamos"
 SERVER = "vamos"
 VAMOS_TOOL = re.compile(r"^mcp__(vamos-mcp|vamos-new|vamos-demo\d*|claude_ai_Vamos_AI|plugin_vamos_vamos|vamos)__(.+)$")
 
@@ -332,9 +332,9 @@ def main():
     w.add_argument("--id", help="a tool_use id from `list`")
     w.add_argument("--nth", type=int, default=-1, help="which match (default -1, the last)")
     w.add_argument("--name", help="mock file name without .md (default: the tool name)")
-    w.add_argument("--case", help="write into evals/<case>/mocks/ so only that case sees it")
+    w.add_argument("--case", help="write into evals/cases/vamos/<case>/mocks/ so only that case sees it")
     w.add_argument("--dir", help="write <dir>/<name>.md exactly (for a library of spare answers), ignoring --out and --case")
-    w.add_argument("--out", help="the plugin's evals dir (default plugins/vamos/evals in this repo)")
+    w.add_argument("--out", help="the plugin's evals dir (default evals/cases/vamos in this repo)")
     w.add_argument("--max-chars", type=int, default=0, help="cut each text field at a paragraph near this length")
     w.add_argument("--max-rows", type=int, default=0, help="keep the first N items of every array")
     w.add_argument("--done-only", action="store_true")
@@ -345,7 +345,7 @@ def main():
     w.add_argument("--dry-run", action="store_true")
     w.set_defaults(fn=cmd_write)
     u = sub.add_parser("use", help="copy a spare answer from mock-library/ into a case's own mocks/")
-    u.add_argument("name", help="a file in plugins/vamos/evals/mock-library/vamos/, e.g. poll-analyze-reel")
+    u.add_argument("name", help="a file in evals/cases/vamos/mock-library/vamos/, e.g. poll-analyze-reel")
     u.add_argument("--case", required=True)
     u.add_argument("--tool", help="the tool it answers (default: worked out from the name)")
     u.set_defaults(fn=cmd_use)

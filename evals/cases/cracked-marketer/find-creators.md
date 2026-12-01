@@ -12,4 +12,4 @@ Four cases replay a real Vamos answer: three saved on 2026-11-09 and one from th
 
 The sheet graders read the skill's `Write` call, and `Write` is a gated tool, so run every case with `--allow-tools Write`. Without it, the reply says file writing is disabled and the run tests nothing about the sheet. Run from `plugins/cracked-marketer`:
 
-    claude plugin eval . --case 'find-creators-*' --runs 1 --model sonnet --allow-tools Write --no-publish --trust-plugin --json /tmp/fc-eval/run.json
+    python3 scripts/eval.py cracked-marketer --case 'find-creators-*' --runs 1 --model sonnet --allow-tools Write --no-publish --trust-plugin --json /tmp/fc-eval/run.json

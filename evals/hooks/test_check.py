@@ -4,14 +4,14 @@
     python3 evals/hooks/test_check.py
 
 Free: no Claude, no Vamos. The source is the real skincare answer saved in
-plugins/vamos/evals/hooks-skincare-talking/mocks/vamos/chat_completion_poll.md (read 2026-11-05).
+evals/cases/vamos/hooks-skincare-talking/mocks/vamos/chat_completion_poll.md (read 2026-11-05).
 Each test changes one thing about a good set of kept hooks, so each rule is tested on its own.
 """
 import copy, json, os, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CHECK = os.path.join(ROOT, "plugins/vamos/skills/hooks/scripts/check.py")
-SOURCE = os.path.join(ROOT, "plugins/vamos/evals/hooks-skincare-talking/mocks/vamos/chat_completion_poll.md")
+SOURCE = os.path.join(ROOT, "evals/cases/vamos/hooks-skincare-talking/mocks/vamos/chat_completion_poll.md")
 
 GOOD = [
     {"said": "Doctor, why does my moisturiser sting right after I wash my face?",

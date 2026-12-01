@@ -1,8 +1,8 @@
 # Cracked marketer's own words in the shared skills
 
-Where a brand's job differs, Cracked marketer's copy of a shared skill has its own words (`src/cracked-marketer/<skill>/`). These cases test those words; Content System's cases in `plugins/vamos/evals/` test the rest. Run from this folder, one `--case` glob at a time:
+Where a brand's job differs, Cracked marketer's copy of a shared skill has its own words (`src/cracked-marketer/<skill>/`). These cases test those words; Content System's cases in `evals/cases/vamos/` test the rest. Run from the repo root, one `--case` glob at a time:
 
-    claude plugin eval . --case 'formats-ads-*' --model sonnet --runs 1 --ablation none --judge-model opus --allow-tools Bash Write --no-publish --trust-plugin --json /tmp/cm-shared/formats.json
+    python3 scripts/eval.py cracked-marketer --case 'formats-ads-*' --model sonnet --runs 1 --ablation none --judge-model opus --allow-tools Bash Write --no-publish --trust-plugin --json /tmp/cm-shared/formats.json
 
 | Case | Ask | What it turns on |
 |---|---|---|

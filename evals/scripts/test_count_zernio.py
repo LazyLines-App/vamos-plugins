@@ -10,7 +10,7 @@ import json, os, subprocess, sys, tempfile, unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 COUNT = os.path.join(ROOT, 'plugins', 'vamos', 'skills', 'content-log', 'scripts', 'count.py')
-CASE = os.path.join(ROOT, 'plugins', 'vamos', 'evals', 'content-log-zernio-numbers', 'mocks')
+CASE = os.path.join(ROOT, 'evals', 'cases', 'vamos', 'content-log-zernio-numbers', 'mocks')
 ZERNIO = os.path.join(CASE, 'zernio', 'fixtures', 'analytics_get_analytics.json')
 FOLLOWERS = os.path.join(CASE, 'zernio', 'fixtures', 'accounts_get_follower_stats.json')
 POLL = os.path.join(CASE, 'vamos', 'chat_completion_poll.md')

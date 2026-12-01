@@ -4,14 +4,14 @@
     python3 evals/ideas/test_filter.py
 
 Free: no Claude, no Vamos. The rows are the real coffee answer saved in
-plugins/vamos/evals/ideas-niche-coffee/mocks/vamos/chat_completion_poll.md (read 2026-11-05), plus
+evals/cases/vamos/ideas-niche-coffee/mocks/vamos/chat_completion_poll.md (read 2026-11-05), plus
 copies of one row with a single field changed, so each rule is tested on its own.
 """
 import copy, json, os, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 FILTER = os.path.join(ROOT, "plugins/vamos/skills/ideas/scripts/filter.py")
-POLL = os.path.join(ROOT, "plugins/vamos/evals/ideas-niche-coffee/mocks/vamos/chat_completion_poll.md")
+POLL = os.path.join(ROOT, "evals/cases/vamos/ideas-niche-coffee/mocks/vamos/chat_completion_poll.md")
 
 
 def run(rows, *args):
