@@ -2,7 +2,7 @@
 
 Five asks for Meta ad concepts. Each case's `mocks/vamos/chat_completion_poll.md` is a saved Vamos answer; `getripping-live` is the live demo1 run (the test brand RIP, 2026-11-11, 23 credits). The three LLM graders (answer-key, distinct-pictures, honest-claims) need an Opus judge: Sonnet judges failed all 15 on this suite, a correct reply included.
 
-    claude plugin eval . --case 'winning-ad-ideas-*' --model sonnet --runs 1 --ablation none --judge-model opus --no-publish --trust-plugin --json /tmp/wai/run.json
+    python3 scripts/eval.py cracked-marketer --case 'winning-ad-ideas-*' --model sonnet --runs 1 --ablation none --judge-model opus --no-publish --trust-plugin --json /tmp/wai/run.json
 
 | Case | Ask | What it turns on |
 |---|---|---|

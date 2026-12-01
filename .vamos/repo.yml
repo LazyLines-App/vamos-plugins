@@ -27,7 +27,8 @@ tests: |
   free, no network). A changed skill script gets its own test there; a changed AI tell in `textstats.py` is
   measured with `evals/scripts/measure_tells.py`. A changed skill description reruns the routing test
   (`python3 evals/routing/route.py evals/routing/cases.tsv`, about $0.05 a case). A changed skill is replayed
-  with `claude plugin eval .` run from inside the plugin's folder, on the saved mocks in `plugins/vamos/evals/`.
+  with `python3 scripts/eval.py <plugin> …` on the saved mocks in `evals/cases/<plugin>/` (outside the plugin
+  folder: Claude's plugin directory takes 512 files at most; the script copies them into a temporary plugin).
   A bug a user hits becomes a saved case. Edit shared skills in `plugins/vamos/skills/` and `src/` once and run
   `python3 scripts/build-skills.py`; never hand-edit the generated copies in `plugins/cracked-marketer/`.
 critical_paths: []

@@ -7,7 +7,7 @@ The routing cases are separate: `evals/routing` at the repo root.
 ## Layout
 
 ```
-plugins/vamos/evals/
+evals/cases/vamos/
   mocks/vamos/<tool>.md       suite-wide default answer for each tool the skills call
   mocks/vamos/_tools.json     the connector's real tool descriptions and input schemas (prod tools/list, 2026-11-11)
   mock-library/vamos/*.md     spare real answers (not read by the runner; copy one into a case)
@@ -18,7 +18,7 @@ plugins/vamos/evals/
 
 How the runner works (Claude Code 2.1.318, https://code.claude.com/docs/en/plugin-evals.md):
 
-- Cases are found under `evals/` of the plugin directory (`plugins/vamos/evals`). Run from `plugins/vamos`. `--eval-dir` or `experimental.evals` in `plugin.json` could move them; we use the default.
+- The runner reads cases only from `evals/` inside the plugin folder (`--eval-dir` can't leave it), and the plugin folder must stay under the directory's 512 files, so the cases live here and `scripts/eval.py` copies the plugin and these cases into a temporary folder and runs there.
 - The mock folder name is the server name in `.mcp.json` (`vamos`), the file name is the tool name. In the run the tools are named `mcp__plugin_vamos_vamos__<tool>`; use that name in graders.
 - A tool with no mock file is not available to Claude. Mocked tools need no `--allow-tools`.
 - The file body is returned as the tool result. `{{input.<field>}}` inserts a field of the call's input. Frontmatter (all optional): `expect:` (guard the input; a violation aborts the run with score 0), `error: true`, `type: agent` (a judge model answers as the server; costs a judge call per tool call, and varies).
@@ -70,8 +70,7 @@ match: not_contains
 4. Write `my-case/prompt.md` (the way a user types it; do not name the skill) and one or two graders: one on the result, one on the steps.
 5. Run it:
    ```
-   cd plugins/vamos
-   claude plugin eval . --case my-case --runs 1 --ablation none --max-cost-usd 1 --no-publish --trust-plugin \
+   python3 scripts/eval.py vamos --case my-case --runs 1 --ablation none --max-cost-usd 1 --no-publish --trust-plugin \
      --output-dir /tmp/eval-out --json /tmp/eval-out/run.json
    ```
    In the JSON, `cases[].arms.with[].mocks.calls` has `total` calls, `unmocked: []` and `costUsd: 0`; `graders` has each verdict.

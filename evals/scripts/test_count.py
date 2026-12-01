@@ -11,7 +11,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 COUNT = os.path.join(ROOT, 'plugins', 'vamos', 'skills', 'content-log', 'scripts', 'count.py')
-ROWS = os.path.join(ROOT, 'plugins', 'vamos', 'evals', 'content-log-week-opusjake', 'mocks', 'vamos', 'chat_completion_poll.md')
+ROWS = os.path.join(ROOT, 'evals', 'cases', 'vamos', 'content-log-week-opusjake', 'mocks', 'vamos', 'chat_completion_poll.md')
 BODY = json.dumps(json.load(open(ROWS, encoding='utf-8'))['data']).encode()
 
 

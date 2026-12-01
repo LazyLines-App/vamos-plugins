@@ -15,6 +15,10 @@ src, dst = sys.argv[1], sys.argv[2]
 if os.path.exists(dst):
     sys.exit(f'{dst} exists: give a new folder')
 shutil.copytree(src, dst, ignore=shutil.ignore_patterns('results'))
+# The saved cases live outside the plugin (evals/cases/<plugin>/); the runner reads them from evals/ inside it.
+cases = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'evals', 'cases', os.path.basename(os.path.normpath(src)))
+if os.path.isdir(cases):
+    shutil.copytree(cases, os.path.join(dst, 'evals'), ignore=shutil.ignore_patterns('results'))
 path = os.path.join(dst, '.mcp.json')
 cfg = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {'mcpServers': {}}
 for arg in sys.argv[3:]:
