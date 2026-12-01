@@ -1,6 +1,6 @@
 ---
 name: "script"
-description: "Writes a reel, TikTok, Short or voiceover script, or a caption, in your own voice from your Vamos workspace, using only what you've really said about yourself: for an idea on your board, one you give, a story of yours, or a draft that sounds like AI. Use for \"write my next reel\", \"write a reel about…\", \"write like me\", \"make this sound less like AI\"."
+description: "Writes a reel, TikTok, Short or voiceover script, or a caption, in your own voice from your Vamos workspace, using only what you've really said about yourself: for an idea on your board, one you give, a story of yours, your version of a video that took off, or a draft that sounds like AI. Use for \"write my next reel\", \"write a reel about…\", \"my version of this video\", \"write like me\", \"make this sound less like AI\"."
 ---
 
 # Script
@@ -28,7 +28,7 @@ description: "Writes a reel, TikTok, Short or voiceover script, or a caption, in
 
 ## Steps
 
-**1. The idea.** The rows at Approved or Picked on the board ([references/board.md](references/board.md)), or the idea they give you. Its hook is the row's Hook, or theirs; an idea with no hook gets one first, the `/cracked-marketer:hooks` way. With no idea yet ("write my week of reels"), run `/cracked-marketer:ideas` first. A draft they paste is a rewrite (below).
+**1. The idea.** The rows at Approved or Picked on the board ([references/board.md](references/board.md)), or the idea they give you. Its hook is the row's Hook, or theirs; an idea with no hook gets one first, the `/cracked-marketer:hooks` way. With no idea yet ("write my week of reels"), run `/cracked-marketer:ideas` first. A draft they paste is a rewrite (below). A link to someone else's video they want their own version of is the find: step 3 reads its beats, and the reply opens with why it worked, in a line, with its views against its creator's median when Vamos gave them.
 
 **2. Read, free.** `get_workspace`, then `get_workspace` with `file` for each of Voice guide, Voice examples, Things you've said, Vamos settings and Marketing plan that its `files` lists, and each Brain skill starting "Structure:" that its `skills` lists. These reads are free and hold their voice, so no Vamos turn loads or writes it.
 
@@ -36,7 +36,7 @@ description: "Writes a reel, TikTok, Short or voiceover script, or a caption, in
 
 **4. Plan** the promise, the skeleton and the target words, per [references/script.md](references/script.md).
 
-**5. Write it** in one go, out loud, in their language (their Voice examples', else their ask's): Said and On screen lines per beat, every "I" sentence sourced or left as a `[your …]` slot, then the caption.
+**5. Write it** out loud, the last payoff line first and then the rest in one pass, in their language (their Voice examples', else their ask's): Said and On screen lines per beat, every "I" sentence sourced or left as a `[your …]` slot, then the caption.
 
 **6. Check in code,** on every draft, rewrites and drafts that are mostly slots included. Save the Said lines (hook first, slots as written), a line `---`, then the On screen lines and the caption as `script.txt`, and what they've really said as `facts.txt` (Things you've said and their own words in this chat outside any draft, even one line), then run
 `python3 scripts/textstats.py check script.txt --facts facts.txt --voice voice.txt --profile voice-numbers.json --seconds [N] --sources find.txt`
@@ -46,7 +46,7 @@ with their Voice examples saved as `voice.txt`, their voice numbers as `voice-nu
 
 **8. Hand it over.** Show the whole script in the reply: Said and On screen by beat, then the caption, the `[your …]` slots they must fill with the words step 6 left for them, and the checks in one line. Put the same on the idea's row and set it to Script ready. When their edits show a habit ("I'd never say 'folks'"), send it to Vamos as a voice correction.
 
-**A rewrite** of their draft (a script, hook or caption) runs as soon as they paste it, before setup and with no Vamos connected too, because it keeps their words. Do step 2's reads when Vamos is there, then keep their order, length and facts (what they sell, their news, their steps) and add no claim of your own. Take out the tells they never use, and turn a question they answer themselves into a plain line that still names what's coming. A story or number about their own past that nothing they've said holds becomes a slot in the same shape that names what goes there ("I had [your number] followers and [your real start]."), on screen and in the caption too, because AI drafts make these up: say so in one line, and put it back when they say it's true. Then run step 6 until it passes, and show the new version in full, then the slots to fill. Before setup, the recap's Next is `/cracked-marketer:setup`, so the next one sounds like them.
+**A rewrite** of their draft (a script, hook or caption) runs as soon as they paste it, before setup and with no Vamos connected too, because it keeps their words. Do step 2's reads when Vamos is there, then keep its kind (a caption comes back as a caption, a hook as a hook, a script as Said and On screen lines), their order, length and facts (what they sell, their news, their steps) and add no claim of your own. Take out the tells they never use, and turn a question they answer themselves into a plain line that still names what's coming. A story or number about their own past that nothing they've said holds becomes a slot in the same shape that names what goes there ("I had [your number] followers and [your real start]."), on screen and in the caption too, because AI drafts make these up: say so in one line, and put it back when they say it's true. Then run step 6 until it passes, and show the new version in full, then each line you changed with theirs beside it and why, in a few words (`Yours: "…" · cut "game-changer", a word your videos never use`), then the slots to fill. Before setup, the recap's Next is `/cracked-marketer:setup`, so the next one sounds like them.
 
 Next is filming it, on them, or `/cracked-marketer:make-video` when the team wants it made: offer it. A video they edit themselves goes on the row's File once they say where it is, and `/cracked-marketer:post` posts it.
 

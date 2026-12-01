@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: loop-today-empty-board
+context:
+  scaffold_script: fixture.sh

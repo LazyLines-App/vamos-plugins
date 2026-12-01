@@ -1,6 +1,6 @@
 ---
 name: "ideas"
-description: "Finds what's going viral in your niche, with your competitors, in their comments on TikTok, Instagram and YouTube, and turns what you can make yours into ideas backed by the post, on your board. Also says whether your own idea is worth making, from lookalikes that hit and missed. Use for \"what's going viral\", \"content ideas\", \"scroll for me\", \"what should I post\", \"which of these should I make\", \"is this worth making\", \"what my followers keep asking for\". Meta ad concepts from the ads that keep running are winning-ad-ideas."
+description: "Finds what's going viral in your niche, with your competitors, in their comments on TikTok, Instagram and YouTube, and turns what you can make yours into ideas backed by the post, on your board. Also checks your own idea or script before you film it: make it, change one thing or skip it, from lookalikes that hit and missed. Use for \"what's going viral\", \"content ideas\", \"scroll for me\", \"what should I post\", \"which of these should I make\", \"is this worth making\", \"should I film this\", \"what my followers keep asking for\". Meta ad concepts from the ads that keep running are winning-ad-ideas."
 ---
 
 # Ideas
@@ -34,10 +34,10 @@ description: "Finds what's going viral in your niche, with your competitors, in 
 > For [brand], [what they sell] to [who], on [platforms]:
 > 1. The 20 biggest outliers from my tracked accounts in the last 7 days, each against its creator's median views.
 > 2. The 20 biggest outliers in [niche] in the last 14 days, from accounts I don't track. Search [2 or 3 searches in their audience's words].
-> 3. What people ask in the comments on my last 20 posts and my tracked competitors' best posts this month, word for word, with likes, grouped by ask; for each ask, my post whose hook or caption already answers it, linked, or "not made yet"; and for each post how many comments want to buy (where to get it, the price, the link).
+> 3. What people ask in the comments on my last 30 posts and my tracked competitors' best posts this month, grouped by ask: how many different people asked, and two or three of their comments word for word with likes; for each ask, my post whose hook or caption already answers it, linked, or "not made yet"; and for each post how many comments want to buy (where to get it, the price, the link).
 > Give each post: link, creator, views, multiple, date, length, format, the hook word for word, and whether it's an ad or paid.
 
-When they ask about one competitor's comments or ads, send only that, naming the competitor. When they ask what their followers keep asking for, send only part 3, for their own posts.
+When they ask about one competitor's comments or ads, send only that, naming the competitor. When they ask what their followers keep asking for, send only part 3, on their own last 30 posts and on the 3 biggest posts of the last 90 days from each of their 3 closest competitors (the first 3 in Tracked accounts, else the 3 Vamos finds closest): many asks sit under a competitor's posts.
 
 **3. Filter in code, then judge.** Save the rows (`data` when it holds them, else curl its `json_url`) and the board as text, and run `python3 scripts/filter.py rows.json --board board.txt` (no `--board` when there's none; `--min-views 2000` in a small niche); it prints what's kept, with labels, and what's dropped and why. Comment asks and ads skip it. Judge what's left on the five tests in [references/ideas.md](references/ideas.md), group the same promise, and pick. Watch only the picks whose video carried them and whose beats the answer doesn't already give, in one turn: "Watch these [N] posts and give each one's beats, what's said and what's on screen." Only on a host with no shell, make the same cuts by hand and say so.
 
@@ -45,17 +45,23 @@ When they ask about one competitor's comments or ads, send only that, naming the
 
 **Dates coming up.** With your web search (free), find the dates in the next six weeks their audience cares about: holidays, awareness months, the niche's own days, each linked to where you found it. Give each date the idea from this run that fits it best and the day to post by, or "no idea fits yet": a date alone never makes an idea. They follow the finds in the reply, and that idea's board row ends its Why it's yours with "post by [day] for [date]". With no web search, leave them out and say so.
 
-**5. The reply** has each find headed by its post, linked, with its multiple and its hook word for word (for a comment ask, the post the comments are on, the likes, and "made" with their post linked or "not made yet"), then its ideas. When they asked what their followers keep asking for, every ask you name gets that mark, the ones you set aside too, and a made one links the post that answers it.
+**5. The reply** has each find headed by its post, linked, with its multiple and its hook word for word (for a comment ask, the post the comments are on, the likes, and "made" with their post linked or "not made yet"), then its ideas. When they asked what their followers keep asking for, rank the asks by how many different people asked, on their posts and on competitors', with the ones not made yet first. Every ask you name gets that mark, the ones you set aside too, and a made one links the post that answers it.
 
 **6. The board.** Add each idea at To review where Vamos settings puts it; a Brain-file board is one `save_brain_file` with the whole board, and new Your calls lines go into Vamos settings the same way. With no board yet, the reply holds them. The Approval setting says where a run stops for their yes; To review is that stop, so it never holds back the reply or the board.
 
-**Their own ideas** (one, or a few to choose between): one turn, with `include_data: true` and `data_scope: "turn"`:
+**Their own ideas** (one, or a few to choose between), checked before they film: one turn, with `include_data: true` and `data_scope: "turn"`:
 > For [brand], [what they sell] to [who], on [platforms]: is each of these worth posting? [their ideas, numbered]. For each, read lookalikes on its topic and format (the format in any niche), each against its creator's median views: how many you read, how many beat their median, and the best 3 and the worst 3 by outlier score, linked.
 
-Each idea gets a verdict from both sides, in Vamos's own counts, and "too few to judge" under 3 lookalikes:
-> **1. Sourdough starter mistakes: worth making.** 5 of 8 lookalikes beat their creator's median. Best: [@a](link) 22× outlier, [@b](link) 9×, [@c](link) 4×. Worst: [@d](link) 0.4× outlier, [@e](link) 0.6×, [@f](link) 0.9×.
+Each idea gets one of three verdicts, from both sides, in Vamos's own counts:
+- **Make it:** most lookalikes beat their median, and the idea already does what the best ones do.
+- **Make it with one change:** most lookalikes beat their median, but the best ones do one thing this idea doesn't (open on the result, cut it shorter, put the number in the hook). Name that one change.
+- **Skip it:** half or fewer beat their median, or the idea fails the bar. Under 3 lookalikes, say "too few to judge: skip it or wait", never a guess.
 
-Then check it against the bar in [references/ideas.md](references/ideas.md), their calls and the board, say plainly which is worth making and why, and give the best ways to make it theirs.
+> **1. Sourdough starter mistakes: make it with one change.** 5 of 8 lookalikes beat their creator's median. Best: [@a](link) 22× outlier, [@b](link) 9×, [@c](link) 4×. Worst: [@d](link) 0.4× outlier, [@e](link) 0.6×, [@f](link) 0.9×. The change: all three best open on the dead starter, so open on yours.
+
+Then check each against the bar in [references/ideas.md](references/ideas.md), their calls and the board, say plainly which to make, and give two or three ways to make it theirs.
+
+**A script they've already written** ("should I film this?"): the same turn on the script, asking Vamos to read it and find videos like it, in their niche and in others. Open on one verdict in capitals, FILM IT, CHANGE ONE THING or DON'T FILM IT YET, and its one reason, then the lookalikes it rests on, the same way. A video already filmed, given as its link, is analyze's.
 
 **7. Tell them how to approve:** set a row to Approved on the board, or reply here ("approve 1 and 3"), and `/cracked-marketer:brief` briefs the ones a creator will film, or `/cracked-marketer:script` writes the ones the team makes ("approve 1 for us, 3 for creators").
 

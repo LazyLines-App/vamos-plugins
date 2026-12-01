@@ -38,9 +38,9 @@ Tell each one around the viewer: the original creator drops out, and the viewer 
 
 ## From comments
 
-A comment ask is a find when it passes the five tests like any find: a specific want nobody has answered on camera, or a free thing people ask for. The idea answers it in the askers' own words; its source is the post, linked, with the likes Vamos gave. Each ask is "made", with their own post whose hook or caption answers it linked, or "not made yet"; ideas answer the ones not made yet. A question any newcomer asks ("how do I start?", "when does it start?") is never a find, however many ask it or whatever post it sits under.
+A comment ask is a find when it passes the five tests like any find: a specific want nobody has answered on camera, or a free thing people ask for. The idea answers it in the askers' own words; its source is the post, linked, with the likes Vamos gave. Each ask is "made", with their own post whose hook or caption answers it linked, or "not made yet"; ideas answer the ones not made yet. A vague question with no specific want in it ("how do I start?", "when does it start?") is never a find, however many ask it or whatever post it sits under. A specific one, even a beginner's ("how heavy should I start?"), is a find when several different people ask it.
 
-Asks to buy (where to get it, the price, the link, a restock) make a buy-stage idea for their own product, even on a competitor's post. Give how many asked per 1,000 views only when Vamos counted them, worked out in code.
+Asks to buy (where to get it, the price, the link, a restock) make a buy-stage idea for their own product, even on a competitor's post. A buy-stage idea shows the product working, a customer's result or a doubt answered; the comment ask is the script's close, never the idea. Give how many asked per 1,000 views only when Vamos counted them, worked out in code.
 
 ## Ads
 

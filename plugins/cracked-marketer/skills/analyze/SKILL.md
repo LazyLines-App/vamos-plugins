@@ -1,6 +1,6 @@
 ---
 name: "analyze"
-description: "Watches any TikTok, Reel or Short, or a whole profile, and says why the hits worked against the same creator's posts made the same way, beat by beat, then saves each structure so your scripts can follow it. Use for \"why did this go viral\", \"grade my reel\", \"break this down\", or a creator's hits and misses."
+description: "Watches any TikTok, Reel or Short, or a whole profile, and says why the hits worked against the same creator's posts made the same way, beat by beat, then saves each structure so your scripts can follow it. Use for \"why did this go viral\", \"grade my reel\", \"break this down\", \"should I post this\", or a creator's hits and misses."
 ---
 
 # Analyze
@@ -53,7 +53,7 @@ A profile opens on its strongest pattern, counted, as in structure.md. Then:
 - the structure: its slots, what never changes, its status, and whether its save came back with an `action`;
 - when setup has run, one script draft for their brand on it, the `/cracked-marketer:script` way, or the offer of one.
 
-When it's their own video, say the lesson in one line; `/cracked-marketer:content-log` weighs it against their other posts.
+When it's their own video, say the lesson in one line; `/cracked-marketer:content-log` weighs it against their other posts. When they ask whether to post it ("should I post this?"), open on one verdict in capitals, POST IT, CHANGE ONE THING or DON'T POST IT YET, and its one reason, then the pair it rests on. The pair rests on the video's own views, so this needs a posted video's link; a draft not yet posted goes to `/cracked-marketer:ideas` as its script (or to review-draft as its file, when this plugin has it).
 
 **Check before the recap:** every number is in a row or is your arithmetic on the rows; each link is one Vamos returned; the miss is from the same account (or the niche, when said) and is not a repost of the hit; "holds" only with two pairs, or one pair and the medians. Next is `/cracked-marketer:brief` on an approved idea with this structure for a creator to film, or `/cracked-marketer:script` for one the team makes.
 
