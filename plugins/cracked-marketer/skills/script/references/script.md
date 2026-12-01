@@ -3,16 +3,18 @@
 ## Before the words
 
 - **The promise:** what the viewer gets from this video, the way they'd say it to a friend, with no mechanism in it ("know which post will flop before I post it", never "run my script past a panel"). The ending pays exactly this.
+- **What's new in it:** the one thing on this topic the viewer hasn't heard yet. Know what the posts this run holds already say (the find, and its lookalikes or comments when the row or step 3 has them), then give the same want a better answer: a real example, a number, a step done the way the user really does it (anything about the user only from Things you've said, else a `[your …]` slot). When you can't find one, say so in one line above the script and name what would give it one (their own result, a story only they have, a test they could run).
 - **The skeleton:** the find's beats when the idea came from a find (keep their order and what each beat does), else a "Structure: [name]" that step 3 brought back and that fits ("holds" before "unproven"), else one of their own script formats from the voice guide. Fill it with the user's subject and their words, never the original's sentences.
 - **The length:** their words a second × the seconds the format runs for them. The rate is the Voice numbers line (Vamos settings or the guide); with none, run `python3 scripts/textstats.py profile` on Voice examples that carry their seconds; with neither, match the find's word count.
 
 ## How it holds
 
 - **A stranger gets every line the moment they hear it,** with no idea what the video is about. Each line answers the question the line before left.
-- **Start near the peak.** No intro. The line after the hook starts paying it; the next one or two sell what's coming or answer the doubt the viewer has right now.
-- **Rehook** past about 25 seconds: it gets bigger, a short signpost then the thing.
+- **But or therefore, never "and then".** Each beat turns the one before or follows from it. Where only "and then" fits between two beats, it's a list: give the beat a cause or cut it. Write the last payoff line first, then the beats that earn it.
+- **Start near the peak.** No intro. The line after the hook starts paying it, never the hook again in other words; the next one or two sell what's coming or answer the doubt the viewer has right now.
+- **Rehook** once in a video past about 25 seconds, between 40% and 80% of the way through: the same job at a bigger size, a short signpost then the thing ("But here's what makes it different."), the doubt they have right now answered, or a live turn ("Watch."). The next line pays it at full size.
 - **Value early, the best payoff last,** one idea. Then only the reveal and the ask, the one the Marketing plan gives the idea's stage.
-- **Every line gives the viewer something to use** on their own account or business: a step with how to do it, or a lesson with what to do with it. A claim any competitor could make, with nothing shown, gives them nothing.
+- **Every line gives the viewer something to use** on their own account or business: a step with how to do it, or a lesson with what to do with it. A claim any competitor could make, with nothing shown, gives them nothing. When the video walks through a process, say what each step does and how, in order.
 - **The video is worth it without the product.** The user's product comes in once, after the value has landed, as the faster way or the answer to "how did you do that?".
 
 ## In their voice
