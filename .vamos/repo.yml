@@ -1,0 +1,41 @@
+schema: 1
+repo: vamos-plugins
+owner: LazyLines-App
+base: main
+release: none
+always_critical: false
+plugin_min: "2.0.0"
+deploy: |
+  Nothing deploys and no GitHub Actions run here. The repository is a public Claude plugin marketplace
+  (`.claude-plugin/marketplace.json`) holding two plugins: `vamos` (Content System, the one in Claude's plugin
+  directory) and `cracked-marketer`. Merging into `main` publishes the files to anyone who adds the
+  marketplace, but an installed copy updates only when the plugin's `.claude-plugin/plugin.json` `version` is
+  bumped (MAINTAINING.md, Releasing). A release is that bump plus a `CHANGELOG.md` line, then
+  `claude plugin tag plugins/<name>`. Content System is resubmitted to the plugin directory by hand after the
+  push; Cracked marketer is not in the directory. The repository is public: nothing private goes in a commit.
+verify:
+  - name: build-skills-check
+    run: python3 scripts/build-skills.py --check
+    docs: true
+  - name: script-tests
+    run: for t in evals/scripts/test_*.py; do python3 "$t" || exit 1; done
+  - name: plugin-validate
+    run: claude plugin validate . && claude plugin validate ./plugins/vamos && claude plugin validate ./plugins/cracked-marketer
+    docs: true
+tests: |
+  No test runner. Each script test is a plain Python file in `evals/scripts/` (`test_<script>.py`, prints `OK`,
+  free, no network). A changed skill script gets its own test there; a changed AI tell in `textstats.py` is
+  measured with `evals/scripts/measure_tells.py`. A changed skill description reruns the routing test
+  (`python3 evals/routing/route.py evals/routing/cases.tsv`, about $0.05 a case). A changed skill is replayed
+  with `claude plugin eval .` run from inside the plugin's folder, on the saved mocks in `plugins/vamos/evals/`.
+  A bug a user hits becomes a saved case. Edit shared skills in `plugins/vamos/skills/` and `src/` once and run
+  `python3 scripts/build-skills.py`; never hand-edit the generated copies in `plugins/cracked-marketer/`.
+critical_paths: []
+critical_also: |
+  What installed users receive and what Claude's plugin directory reviews: `.claude-plugin/marketplace.json`,
+  each plugin's `.claude-plugin/plugin.json` (version, connector and metadata), the Vamos connector URL, and
+  any skill text that tells Claude to spend credits, post, pay creators or message a real person. Directory
+  submissions, spend beyond Claude and Vamos credits, and anything that messages a real person stay with Levi
+  (MAINTAINING.md, Who says yes). The repository is public, so a private path, name or number in a commit is
+  a leak.
+never: []
