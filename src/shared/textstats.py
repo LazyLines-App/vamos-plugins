@@ -66,10 +66,12 @@ def tell_hits(text):
     return [(name, m.group(0).strip(), fix) for name, rx, fix in TELL_RES for m in rx.finditer(text)]
 
 def sentences(text):
-    parts = re.split(r"(?<=[.!?])\s+|\n+", text.strip())
+    parts = re.split(r"(?<=[.!?؟])\s+|\n+", text.strip())
     return [p.strip() for p in parts if re.search(r"\w", p)]
 
 def words(text):
+    # Optional Arabic vowel marks fall outside Python's word character class.
+    text = re.sub(r"[\u0640\u064b-\u0652\u0670]", "", text)
     return re.findall(r"(?:[^\W_]|')+", straight(text).lower())
 
 def per100(n, total):
