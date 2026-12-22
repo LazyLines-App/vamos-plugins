@@ -55,6 +55,14 @@ def run(text, prof=None, facts=""):
     return textstats.check(text, prof or {}, None, [], facts)
 
 
+class ArabicText(unittest.TestCase):
+    def test_vowel_marks_do_not_split_words(self):
+        self.assertEqual(textstats.words('هَلْ تَكْتُبُ؟'), ['هل', 'تكتب'])
+
+    def test_question_mark_ends_a_sentence(self):
+        self.assertEqual(textstats.sentences('هل تكتب؟ نعم.'), ['هل تكتب؟', 'نعم.'])
+
+
 class TheTells(unittest.TestCase):
     def test_every_tell_has_a_spoken_line(self):
         self.assertEqual({t for t, _, _ in SPOKEN} - {"story"}, {n for n, _, _ in textstats.TELLS})
