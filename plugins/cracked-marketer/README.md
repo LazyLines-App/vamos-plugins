@@ -44,7 +44,7 @@ In Claude Code:
 
 1. `/plugin marketplace add LazyLines-App/vamos-plugins`
 2. `/plugin install cracked-marketer@vamos-plugins`
-3. Run `/mcp`, pick vamos and sign in. A free account (200 credits, once) is enough to try it; a weekly loop needs a paid plan.
+3. Run `/mcp`, pick vamos and sign in. A free account (100 credits, once) is enough to try it; a weekly loop needs a paid plan.
 4. Type `/cracked-marketer:setup`.
 
 In the Claude app (chat and Cowork): Customize → Plugins → Add marketplace, enter `LazyLines-App/vamos-plugins`, install Cracked marketer, then connect Vamos on its Connectors tab. It installs from this marketplace only; it isn't in Claude's plugin directory.

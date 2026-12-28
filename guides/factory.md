@@ -106,7 +106,7 @@ Find → script → storyboard → build → post → learn, and again. You pick
 | Tier | You need | Price (read 25 Nov 2026) |
 |---|---|---|
 | Research and writing (chapters 1 to 4, 8, 9) | Claude Pro, or Max for heavy weeks | $20 a month (Pro) |
-| | Vamos, the research connector | Free: 200 credits, once. Pro: $49 a month for 2,000 credits |
+| | Vamos, the research connector | Free: 100 credits, once. Pro: $39 a month for 2,000 credits |
 | | Notion or a Google Sheet for your board | Free |
 | + video (chapters 5, 6) | Claude Code (comes with Pro and Max) on a Mac or Linux computer | Included |
 | | Node 22, FFmpeg, Python 3, Tesseract, HyperFrames | Free |

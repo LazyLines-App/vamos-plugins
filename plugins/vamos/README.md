@@ -35,7 +35,7 @@ Any part works alone: ideas for this week, a script for your own idea, a breakdo
 In the Claude app (chat and Cowork):
 
 1. Open Customize → Plugins → Add marketplace, enter `LazyLines-App/vamos-plugins`, and install Vamos. Once it's in Claude's directory, it's also under Discover.
-2. Open the plugin's Connectors tab, press Connect and sign in to Vamos. A free account (200 credits, once) is enough to try it; a weekly loop needs a paid plan.
+2. Open the plugin's Connectors tab, press Connect and sign in to Vamos. A free account (100 credits, once) is enough to try it; a weekly loop needs a paid plan.
 3. Type `/vamos:setup`.
 
 In Claude Code: `/plugin marketplace add LazyLines-App/vamos-plugins`, then `/plugin install vamos@vamos-plugins`, then run `/mcp`, pick vamos and sign in. Then type `/vamos:setup`.
