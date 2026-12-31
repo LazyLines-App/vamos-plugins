@@ -50,7 +50,7 @@ From our list dated 2026-11-10 and 2026-11-11, not re-checked today.
 - Brex and Mercury perks: for US-registered companies.
 - Google Cloud's AI tier: for VC-funded startups.
 
-**Your kit: $69 a month.** Claude Pro $20, Vamos Pro $49, Zernio $0 for 2 accounts, Apify free plan $0, ElevenLabs $0 with the grant (each read on its own page, 2026-11-09 to 11-11). A video generator such as Kling Standard, about $6.99, is a secondhand price, so it's not in the total.
+**Your kit: $59 a month.** Claude Pro $20, Vamos Pro $39, Zernio $0 for 2 accounts, Apify free plan $0, ElevenLabs $0 with the grant (each read on its own page, 2026-11-10 to 12-31). A video generator such as Kling Standard, about $6.99, is a secondhand price, so it's not in the total.
 
 </example>
 
