@@ -106,7 +106,7 @@ Find → script → storyboard → build → post → learn, and again. You pick
 | Tier | You need | Price (read 25 Nov 2026) |
 |---|---|---|
 | Research and writing (chapters 1 to 4, 8, 9) | Claude Pro, or Max for heavy weeks | $20 a month (Pro) |
-| | Vamos, the research connector | Free: 200 credits, once. Pro: $49 a month for 2,000 credits |
+| | Vamos, the research connector | Free: 100 credits, once. Pro: $39 a month for 2,000 credits |
 | | Notion or a Google Sheet for your board | Free |
 | + video (chapters 5, 6) | Claude Code (comes with Pro and Max) on a Mac or Linux computer | Included |
 | | Node 22, FFmpeg, Python 3, Tesseract, HyperFrames | Free |
@@ -128,7 +128,7 @@ Find → script → storyboard → build → post → learn, and again. You pick
 | A script you approve | up to about 60 (not yet measured) |
 | **The weekly loop** (ideas twice, content log once, the pack) | **130 to 200 a week, plus your scripts** |
 
-These are estimates; a run's real cost depends on how much it reads, and each run tells you before and after. In our test run on a new free account, chapters 1 to 3 (first win, setup, one ideas run) used 132 of the 200 free credits. The weekly loop needs a paid plan (Vamos Pro).
+These are estimates; a run's real cost depends on how much it reads, and each run tells you before and after. In our test run on a new free account in November 2026, when free accounts got 200 credits, chapters 1 to 3 (first win, setup, one ideas run) used 132 of them. A free account made now gets 100, once. The weekly loop needs a paid plan (Vamos Pro).
 
 ### Time
 
@@ -369,7 +369,7 @@ An idea left at To review for 14 days goes to Stale. Silence is never a yes.
 
 **Input:** the same test run as chapter 2 (OLIPOP, 25 Nov 2026): `/cracked-marketer:setup` with the six answers, then `/cracked-marketer:ideas`. Nothing else was typed.
 
-**What it cost:** setup 66 credits and 17 minutes; ideas 60 credits and 15 minutes. Chapters 1 to 3 together used 132 of the 200 free credits.
+**What it cost:** setup 66 credits and 17 minutes; ideas 60 credits and 15 minutes. Chapters 1 to 3 together used 132 of the 200 free credits a new account got then; a free account made now gets 100, once.
 
 **Output:** 4 finds and 12 ideas on the board. One find and the straight swap it led with, as they landed:
 
