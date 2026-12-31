@@ -71,7 +71,7 @@ The Cracked marketer kit at its cheapest. Only **official** prices go in a total
 | Piece | Cheapest | $/month | Source |
 |---|---|---|---|
 | Claude | Pro, billed monthly ($17 billed yearly) | 20 | official · 2026-11-11 |
-| Vamos | Free: 200 credits once, for a new account. Pro: 2,000 credits a month | 0 or 49 | official · 2026-11-09 |
+| Vamos | Free: 100 credits once, for a new account. Pro: 2,000 credits a month | 0 or 39 | official · 2026-12-31 |
 | Board | The plugin's local board file, or a Notion or Google Sheet they already have | 0 | official · 2026-11-11 |
 | Zernio | 2 accounts free, then $6 each | 6 per account after 2 | official · 2026-11-11 |
 | Apify | Free plan | 0 | official · 2026-11-10 |
